@@ -1,7 +1,7 @@
 # Repositorio Web
 
 ## Descripción
-Este repositorio contiene mis prácticas de programación y desarrollo web.
+Este repositorio contiene mis prácticas de programación y desarrollo web de la uce.
 
 ## Requisitos
 - Git
