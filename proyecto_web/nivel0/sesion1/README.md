@@ -13,12 +13,10 @@ Este repositorio contiene mis prácticas de programación y desarrollo web de la
 3. Explorar las carpetas de las prácticas.
 
 ## Autor
-Roger Saviñón
+Roger H. Saviñon Natera
 
 ## Ramas
 - main: versión principal.
 - develop: rama de desarrollo.
 - feature: nuevas funcionalidades y prácticas.
 
-## Hecho por:
-Roger H. Saviñon Natera
